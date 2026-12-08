@@ -1,0 +1,11 @@
+syndromes: 32768 candidate distance evaluations: 2097152
+local error patterns (b=0): 7547 min opposite-class distance: 9
+balanced cuts: 35 uncut count per edge: 15
+r,e,selective_cost,selective_distance,full_cost,full_distance
+1,4,21,9,32,9
+3,13,63,27,285,27
+5,22,105,45,790,45
+7,31,147,63,1547,63
+11,49,231,99,3817,99
+101,454,2121,909,321382,909
+PASS: all finite checks. No claim of scientific novelty.

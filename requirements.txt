@@ -1,0 +1,2 @@
+# Optional numerical MILP solver; core and non-MILP tests are standard library.
+scipy==1.17.0

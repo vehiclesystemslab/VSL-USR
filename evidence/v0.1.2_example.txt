@@ -1,0 +1,4 @@
+Documentation example executed against unchanged v0.1.1 src/usr.py, then included in v0.1.2.
+identifiable True distance 3 cost 9 decode (0, (1, 2))
+numerical solver: ((3, 0, 0, 3, 3, 0), 9)
+PASS: asserted identifiability, exact distance, cost and decoder; numerical optimum matches closed-form pair optimum. Synthetic example only.

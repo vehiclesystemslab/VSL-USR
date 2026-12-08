@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research candidate, cite the version you inspected."
+title: "Universal Selective Reconstruction: Structural Contraction and Optimal Measurement Costs"
+type: software
+authors:
+  - name: "Vehicle Systems Lab"
+version: 0.1.4
+abstract: "Research candidate for exact selective reconstruction in fixed binary measurement catalogs. Motivated by mathematical questions raised by RSA and integer factorization; no cryptographic result or factoring improvement is claimed. Scientific priority and general efficiency are not claimed."
+keywords:
+  - "selective reconstruction"
+  - "RSA (research motivation)"
+  - "integer factorization (research motivation)"
+  - "cryptography"
+  - "inverse problems"
+  - "structural contraction"
+  - "function-correcting codes"
+  - "syndrome trellis"
+  - "measurement cost optimization"

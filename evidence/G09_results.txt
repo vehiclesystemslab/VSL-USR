@@ -1,0 +1,10 @@
+catalogs=4096; exact_distance_checks=331776; exact_decoder_checks=12288
+paired catalog recovery enumeration checked for r=1..8 only
+r=1 measurements=2 minimal_sets=2 states=3 arcs=2 max_layer=1
+r=4 measurements=8 minimal_sets=16 states=20 arcs=24 max_layer=4
+r=8 measurements=16 minimal_sets=256 states=44 arcs=56 max_layer=4
+r=16 measurements=32 minimal_sets=65536 states=92 arcs=120 max_layer=4
+r=32 measurements=64 minimal_sets=4294967296 states=188 arcs=248 max_layer=4
+r=64 measurements=128 minimal_sets=18446744073709551616 states=380 arcs=504 max_layer=4
+MILP checks against exhaustive or analytical optima: 44 ; SciPy: 1.17.0
+PASS: all executed checks; no universality or priority claim.
